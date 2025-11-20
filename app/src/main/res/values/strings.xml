@@ -1,0 +1,36 @@
+<resources>
+    <string name="app_name">Contact Database</string>
+    <string name="app_title">Contact Database</string>
+
+    <!-- Main Activity -->
+    <string name="select_avatar_label">Select Profile Avatar</string>
+    <string name="contact_info_label">Contact Information</string>
+    <string name="hint_name">Name</string>
+    <string name="hint_birth_date">Birth Date (DD/MM/YYYY)</string>
+    <string name="hint_email">Email</string>
+    <string name="add_contact">Add Contact</string>
+    <string name="view_contacts">View Contacts</string>
+    <string name="choose_avatar">Choose Avatar</string>
+
+    <!-- Contact List Activity -->
+    <string name="contacts_list_title">All Contacts</string>
+    <string name="header_avatar">Avatar</string>
+    <string name="header_id">ID</string>
+    <string name="header_name">Name</string>
+    <string name="header_birth_date">Birth Date</string>
+    <string name="header_email">Email</string>
+    <string name="back">Back</string>
+
+    <!-- Avatar Selection Dialog -->
+    <string name="select_avatar_title">Choose an Avatar</string>
+
+    <!-- Content Descriptions -->
+    <string name="selected_avatar_desc">Selected avatar</string>
+    <string name="contact_avatar_desc">Contact avatar</string>
+    <string name="avatar_option_desc">Avatar option</string>
+
+    <!-- Toast Messages -->
+    <string name="toast_fill_all_fields">Please fill all fields</string>
+    <string name="toast_contact_added">Contact added successfully</string>
+    <string name="toast_contact_failed">Failed to add contact</string>
+</resources>
